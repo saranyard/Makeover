@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+}
+
+.header-container {
+    /* width: auto; */
+    margin: 0;
+    position: sticky;
+    /* box-sizing: border-box; */
+}
+
+.mynavbar {
+    /* width: 100vw; */
+    /* position: sticky; */
+    top: 0;
+    left: 0;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: Purple;
+
+}
+
+.mynavbar li a {
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+.search-container {
+    position: relative;
+
+}
+
+.search-input {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    width: 350px;
+    background-color: lightgrey;
+}
+
+.fa-search {
+    position: absolute;
+    right: 10px;
+    top: 25%;
+    font-size: 34px;
+    color: gray;
+
+}
+
+.fa-user {
+    font-size: 24px;
+    color: white;
+    position: absolute;
+    right: 50px;
+    top: 65px;
+    /* width: 50px; */
+    /* height: 50px; */
+    /* padding: 10px; */
+
+}
+
+input::placeholder {
+    font-size: 1.5em;
+    color: darkgray;
+    font-weight: bolder;
+}
+
+
+
+
+.client {
+    background-color: #ccc;
+}
+.clientsec
+{
+    text-transform: capitalize;
+    height: 2200px;
+    width: 95%;
+    border: 1px solid white;
+    margin: auto;
+    margin-bottom: 50px;
+    background-color: white;
+    margin-top: 50px;
+    padding-top: 50px;
+}
+.clientsec>button
+{
+    
+    text-decoration: none;
+    font-size: 30px;
+    color: black;
+    border: none;
+    background-color: white;
+}
+.gridsec
+{
+    display: flex;
+justify-content: flex-start;
+gap:5rem;
+margin: 60px;
+}
+.gridsec>div>h2
+{
+    font-size: 30px;
+    font-weight: 400;
+}
+.first-column
+{
+    line-height: 50px;
+}
+
+.lined-text {
+  border-bottom: 2px solid #000; 
+  padding-bottom: 5px; 
+  /* margin: 0;  */
+  /* display: inline-block;  */
+  line-height: 140px;
+
+}
+.side
+{
+    line-height: 50px;
+    margin-top: 30px;
+}
+.opacity>p
+{
+    opacity: 0.7;
+    line-height: 50px;
+    font-size: 30px;
+}
+.btn123
+{
+    border: 1px solid;
+    background-color: blue;
+        margin-top: 40px;
+
+    color: white;
+    text-align: center;
+    width: 70%;
+    border-radius: 10px;
+    font-size: 30px;
+    opacity: 0.5;
+    height: 80px;
+}
+
+
+.form-container>.form>label
+{
+font-size: 40px;
+line-height: 50px;}
+
+input {
+  width: 100%;
+  padding: 30px 20px; 
+  margin: 8px 0; 
+  box-sizing: border-box; 
+  border: 1px solid black; 
+  font-size: 16px; 
+}
+input,label
+{
+    margin: 30px;
+}
+input:last-child
+{
+padding: 80px;}
+
+
+
+.phone-input-wrapper {
+  border: 1px solid #0f0c0c;
+  border-radius: 4px;
+
+  display: flex; 
+  margin-left: 30px;
+}
+.phone-input-wrapper>select
+{
+    padding: 30px;
+    font-size: 30px;
+    border-right: 2px solid;
+}
+
+
+.phone-input-wrapper input[type="tel"] {
+  border: none;
+  padding: 8px 12px;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+}
+
+@media(max-width:576px)
+{
+.gridsec
+{
+flex-direction: column;
+}
+}
+
+
+
+
+
+
+
+
+
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: purple;
+    color: white;
+    padding: 80px;
+    line-height: 50px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-head {
+    width: 100%;
+    flex: 0 0 calc(24% - 10px);
+
+}
+
+hr {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.copy {
+    font-size: 20px;
+   margin-right: 200px;
+}
+
+.icons i {
+    padding: 20px;
+    font-size: 50px;
+}
+
+.foot-child {
+    font-size: 25px;
+}
+
+@media (max-width:576px) {
+    .mynavbar {
+        flex-direction: column;
+    }
+
+}
+
+@media(max-width:576px)
+{
+      .footer-container
+    {
+        flex-direction: column;
+    }
+}
